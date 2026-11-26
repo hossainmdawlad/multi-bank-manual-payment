@@ -1,4 +1,4 @@
-=== Multi Bank Manual Payment ===
+=== Technoviable Multi Bank Manual Payment ===
 Contributors: hossainawlad
 Tags: woocommerce, payment gateway, multiple bank transfer, manual payment, bank payment gateway
 Requires at least: 6.0
@@ -8,13 +8,12 @@ Requires PHP: 7.4
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-WooCommerce gateway that allows customers to choose from multiple bank accounts and upload a payment receipt (screenshot/image) during checkout for manual verification.
+WooCommerce gateway for multiple bank accounts. Customers select a bank and upload a payment receipt image at checkout for manual order verification.
 
 == Description ==
 
 This plugin adds a secure **Multi Bank Manual Payment** option to your WooCommerce store. Customers can choose their preferred bank from a list of configured bank accounts, view the full account details (number, holder name, branch, routing, SWIFT code, address), and **upload a screenshot or photo of their bank payment receipt** directly on the checkout page. The uploaded image is securely stored and displayed in the order details for easy manual verification by the store admin.
 
-**Perfect for businesses that receive payments through multiple bank accounts.**
 
 **Features:**
 * Configure **unlimited bank accounts** — add or remove banks from the settings page at any time.
@@ -29,7 +28,7 @@ This plugin adds a secure **Multi Bank Manual Payment** option to your WooCommer
 * No sensitive API keys needed — secure and lightweight.
 
 == Installation ==
-1. Upload the `multi-bank-manual-payment` folder to the `/wp-content/plugins/` directory.
+1. Upload the `technoviable-multi-bank-manual-payment` folder to the `/wp-content/plugins/` directory.
 2. Activate the plugin through the **Plugins** menu in WordPress.
 3. Go to **WooCommerce → Settings → Payments**.
 4. Find **"Multi Bank Manual Payment"** and click **Manage**.

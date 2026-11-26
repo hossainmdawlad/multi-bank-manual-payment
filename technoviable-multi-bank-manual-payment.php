@@ -1,7 +1,7 @@
 <?php
 /*
-Plugin Name: Multi Bank Manual Payment
-Plugin URI:  https://wordpress.org/plugins/multi-bank-manual-payment/
+Plugin Name: Technoviable Multi Bank Manual Payment
+Plugin URI:  https://wordpress.org/plugins/technoviable-multi-bank-manual-payment/
 Description: WooCommerce payment gateway allowing customers to choose from multiple bank accounts, view full account details including SWIFT code and bank address, and upload a payment receipt (screenshot/image) during checkout for manual verification.
 Version:     3.0.0
 Author:      Hossain Md. Awlad
@@ -12,7 +12,7 @@ Requires Plugins: woocommerce
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 Contributors: hossainmdawlad
-Text Domain: multi-bank-manual-payment
+Text Domain: technoviable-multi-bank-manual-payment
 Domain Path: /languages
 Stable tag:  3.0.0
 */
@@ -76,7 +76,7 @@ if ( is_plugin_active( 'woocommerce/woocommerce.php' ) ) {
     // Hook at priority 11 to ensure WooCommerce has already loaded WC_Payment_Gateway class
     add_action( 'plugins_loaded', function() {
         if ( class_exists( 'WC_Payment_Gateway' ) ) {
-            require_once plugin_dir_path( __FILE__ ) . 'includes/class-mbmp-wc-gateway-multi-bank-manual-payment.php';
+            require_once plugin_dir_path( __FILE__ ) . 'includes/class-mbmp-wc-gateway-technoviable-multi-bank-manual-payment.php';
 
             // Register the gateway filter AFTER class is loaded
             add_filter( 'woocommerce_payment_gateways', function( $methods ) {
